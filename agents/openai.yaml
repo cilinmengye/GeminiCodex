@@ -1,0 +1,6 @@
+interface:
+  display_name: "Gemini + Codex Collaboration"
+  short_description: "Event-driven, zero-polling Conductor (Gemini) and Worker (Codex) collaboration workflow."
+  default_prompt: "Use $gemini-codex to plan a bounded round, arm the zero-polling reply bridge, dispatch the brief to Codex, and independently audit the returned artifacts."
+policy:
+  allow_implicit_invocation: true

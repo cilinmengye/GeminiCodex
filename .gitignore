@@ -1,0 +1,21 @@
+# Runtime message bus and local scratch artifacts
+.codex_bus/
+*.tmp.*
+reply_*.json
+sent_*.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
